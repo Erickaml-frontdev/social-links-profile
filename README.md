@@ -34,7 +34,7 @@ Users should be able to:
 
 ### Links
 
-- - Solution URL: [Social links profile solution](https://www.frontendmentor.io/solutions/social-links-profile-with-css-custom-properties-and-link-states-hTR3A2tbOt)
+- Solution URL: [Social links profile solution](https://www.frontendmentor.io/solutions/social-links-profile-with-css-custom-properties-and-link-states-hTR3A2tbOt)
 - Live Site URL: [Social Profil Link on Netlify](https://pj-social-links-profile.netlify.app/)
 - Repository URL: [Social Profil Link on Github](https://github.com/Erickaml-frontdev/social-links-profile.git)
 
