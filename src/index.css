@@ -1,0 +1,119 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+@font-face {
+  font-family: "Inter Variable";
+  src: url("../assets/fonts/Inter-VariableFont_slnt\,wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-display: swap;
+}
+:root{
+    --color-accent: hsl(75, 94%, 57%);
+    --color-white: hsl(0, 0%, 100%);
+    --color-link-bg: hsl(0, 0%, 20%);
+    --color-card-bg: hsl(0, 0%, 12%);
+    --color-page-bg: hsl(0, 0%, 8%);
+    --radius-card: 12px;
+    --radius-link: 8px;
+    
+    --font-family: "Inter Variable", sans-serif;
+    --font-size-base: 0.875rem;
+    --font-size-title: 1.5rem;
+    --font-weight-regular: 400;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+
+    --space-2xs: 0.25rem;
+    --space-xs: 1rem;
+    --space-sm: 1.1rem;
+    --space-md: 1.71rem;
+    --space-lg: 2.8rem;
+    
+    --line-height-base: 1.5;
+    --line-height-title: 1.2;
+}
+
+body{
+    font-size: var(--font-size-base);
+    margin: 20px;
+}
+main{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-family);
+    min-height: 100vh;
+    
+}
+
+.card{
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+    width: 100%;
+    max-width: 384px;
+    padding: var(--space-lg);
+    text-align: center;
+    border-radius: var(--radius-card);
+    color: var(--color-white);
+    background-color: var(--color-card-bg);
+}
+
+.card-header{
+    display: flex;
+    flex-direction: column;
+}
+.card-header img{
+    width: 88px;
+    height: 88px;
+    margin: 0 auto;
+    border-radius: 50%;
+}
+
+.card-header-title{
+    font-size: var(--font-size-title);
+    font-weight: var(--font-weight-semibold);
+    margin-top: var(--space-md);
+    margin-bottom: var(--space-2xs);
+}
+
+.location{
+    margin-bottom: var(--space-md);
+}
+span{
+    color: var(--color-accent);
+    font-weight: var(--font-weight-bold);
+    font-style: normal;
+    
+}
+.card-social-links ul{
+    display: flex;
+    flex-direction: column;
+    list-style-type: none;
+    gap: var(--space-sm);
+}
+
+.card-social-links a {
+  display: block;
+  padding: var(--space-xs);
+  text-decoration: none;
+  font-weight: var(--font-weight-bold);
+  color: var(--color-white);
+  border-radius: var(--radius-link);
+  background-color: var(--color-link-bg);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+.card-social-links a:hover,
+.card-social-links a:focus-visible {
+    width: 100%;
+  background-color: var(--color-accent);
+  color: var(--color-page-bg);
+}
