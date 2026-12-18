@@ -44,7 +44,6 @@
 body{
     background: var(--color-page-bg);
     font-size: var(--font-size-base);
-    margin: 20px;
 }
 main{
     display: flex;
@@ -52,6 +51,7 @@ main{
     justify-content: center;
     font-family: var(--font-family);
     min-height: 100vh;
+    padding: var(--space-sm);
 }
 
 .card{
