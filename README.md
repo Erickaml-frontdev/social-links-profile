@@ -34,7 +34,7 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
+- Solution URL: [Social Profil Link Solution](https://www.frontendmentor.io/challenges/social-links-profile-UG32l9m6dQ)
 - Live Site URL: [Social Profil Link on Netlify](https://pj-social-links-profile.netlify.app/)
 - Repository URL: [Social Profil Link on Github](https://github.com/Erickaml-frontdev/social-links-profile.git)
 
@@ -61,7 +61,6 @@ This challenge was my first time organising a whole stylesheet around CSS custom
 }
 ```
 I also learned that interactive styles belong on the element that receives the interaction. My link background, padding and border-radius first sat on the li, so the hover state only covered the text. Moving them to the a with display: block made the whole button clickable and the hover state cover the full link, with a visible :focus-visible state for keyboard users.
-Continued developme
 
 ### Continued development
 
@@ -70,8 +69,8 @@ I want to keep practising spacing decisions: which element is the parent, when t
 
 ### Useful resources
 
-- [MDN - Using CSS custom properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascading_variables/Using_custom_properties) - T This helped me structure my variables in :root.
-- [MDN - @font-face](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@font-face) - his helped me load the local Inter variable font with a weight range.
+- [MDN - Using CSS custom properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascading_variables/Using_custom_properties) - This helped me structure my variables in :root.
+- [MDN - @font-face](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@font-face) - This helped me load the local Inter variable font with a weight range.
 
 
 ## Author
